@@ -1,0 +1,162 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;    
+    box-sizing: border-box;
+    /* background-color: rgb(192, 191, 191); */
+  
+
+}
+
+/* Site whole Container */
+.site-container{
+    width: 100%;
+    max-width: 1300px;
+    padding: 10px;
+    margin: 0 auto;
+}
+
+/* Header   */
+.site-header{
+   width: 100%;
+   height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 15px;
+}
+
+/* Header section of the site in the logo sub-section  */
+
+.site-header .header-logo{
+    width: 10%;
+    padding: 10px;
+    margin-left: 10%;
+}
+.site-header .header-logo img{
+    width: 200px;
+    height: 100px;
+    cursor: pointer;
+
+}
+
+/* Header-Links */
+.site-header .header-links{
+    padding: 15px;
+    width: 35%;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-left: 12%;
+}
+.header-links a {
+    text-decoration: none;
+    color: #000;
+    font-size: 18px;
+    font-weight: 700;
+    white-space: nowrap;
+    margin-right: 15px;
+}
+.header-links a:first-child {
+  margin-right: 0;
+}
+.header-links a:hover{
+    color: red;
+}
+
+/* Header section of the site in the button sub-section  */
+.site-header .header-button{
+    width: 10%;
+    padding: 5px;
+    
+}
+.site-header .header-button button{
+    width: 55%;
+    height: 30px;
+    border: none;
+    border-radius: 5px;
+    box-shadow: 0px 0px 2px #000;
+    padding: 5px;
+    font-size: 16px;
+    font-weight: 600;
+    margin-top: 15px;
+    cursor: pointer;
+    background-color: rgb(242, 61, 61);
+}
+.site-header .header-button button:hover{
+    background-color: rgb(243, 109, 109);
+}
+
+/* Site body  */
+
+.site-container .site-body{
+    width: 100%;
+    margin-top: 20px;
+}
+
+.body-images{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+.body-images img{
+    width: 100%;
+    height: 180px;
+    padding: 0;
+    border-top-left-radius: 16px;
+    border-top-right-radius: 16px;
+
+}
+
+.body-images .items{
+    width: 350px;
+    height: 350px;
+    margin-left: 7px;
+    box-shadow: 0px 0px 10px #000;
+    border-top-left-radius: 16px;
+    border-top-right-radius: 16px;
+    
+
+}
+
+/* Body of the Body  */
+
+.site-body .body-bg{
+    width: 99.48vw;
+    margin-left: calc(50% - 50vw);
+    min-height: 420px;
+    background-image: linear-gradient(
+            to bottom,
+            rgba(12, 18, 28, 0.25) 0%,
+            rgba(12, 18, 28, 0.55) 100%
+        ), url('../images/img-001.jpeg');
+    background-size: 100% 100%;
+    background-position: 48% 58%;
+    background-repeat: no-repeat;
+    overflow: hidden;
+}
+
+/* .site-body .body-bg {
+    width: 100vw;
+    margin-left: calc(50% - 50vw);
+    min-height: 420px; 
+    padding: 56px 24px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+
+    background-image:
+        linear-gradient(
+            rgba(12, 18, 28, 0.45),
+            rgba(12, 18, 28, 0.55)
+        ),
+        url('../images/img-002.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    overflow: hidden;
+} */
