@@ -19,7 +19,7 @@
 /* Header   */
 .site-header{
    width: 100%;
-   height: 80px;
+   height: 70px;
     display: flex;
     align-items: center;
     justify-content: flex-start;
@@ -124,39 +124,42 @@
 .site-body .body-bg{
     width: 99.48vw;
     margin-left: calc(50% - 50vw);
-    min-height: 420px;
+    min-height: 730px;
     background-image: linear-gradient(
             to bottom,
             rgba(12, 18, 28, 0.25) 0%,
             rgba(12, 18, 28, 0.55) 100%
-        ), url('../images/img-001.jpeg');
+        ), url('../images/img-002.jpeg');
     background-size: 100% 100%;
     background-position: 48% 58%;
     background-repeat: no-repeat;
     overflow: hidden;
+    /* position: fixed; */
+}
+.site-body .body-bg h1{
+    color: #fff;
+    font-size: 44px;
+    text-align: center;
+    padding: 10px;
+    margin: 200px auto;
+    font-family: Palatino, "Palatino Linotype", "Book Antiqua", Georgia, serif;
+    margin-bottom: 0;
+}
+.site-body .body-bg p{
+    color: #fff;
+    font-size: 20px;
+    text-align: center;
+    /* padding: 10px; */
+    font-family: Palatino, "Palatino Linotype", "Book Antiqua", Georgia, serif;
+    margin-bottom: 0;
 }
 
-/* .site-body .body-bg {
-    width: 100vw;
-    margin-left: calc(50% - 50vw);
-    min-height: 420px; 
-    padding: 56px 24px;
-
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
+/* Footer  */
+.site-footer{
+    width: 100%;
+    background-color: #333;
     color: #fff;
-
-    background-image:
-        linear-gradient(
-            rgba(12, 18, 28, 0.45),
-            rgba(12, 18, 28, 0.55)
-        ),
-        url('../images/img-002.jpeg');
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    overflow: hidden;
-} */
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
