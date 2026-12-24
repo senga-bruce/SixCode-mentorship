@@ -10,14 +10,20 @@
 </head>
 <body>
     <div class="main-container">
-        <div class="container game-container p-5">
-            <div class="game-header">
-                <center><img src="images/icon-2-copy.png" class="image-fluid"></center> 
+        <div class="container game-container p-4">
+            <div class="game-header d-flex">
+                <div class="header-image">
+                    <img src="images/icon-2-copy.png" class="image-container ms-5">
+                </div>
+                <div class="sense-btn item-end mt-5">
+                    <button class="btn btn-danger ms-5 fs-6"><strong>Reset</strong></button>
+                    <button class="btn btn-primary fs-6"><strong>Auto-play</strong></button>
+                </div>
             </div>
-            <div class="sense-btn">
+            <!-- <div class="sense-btn item-end">
                 <button class="btn btn-danger ms-5 fs-6"><strong>Reset</strong></button>
                 <button class="btn btn-primary fs-6"><strong>Auto-play</strong></button>
-            </div>
+            </div> -->
             <div class="character-container d-flex">
                 <div class="player-1 p-5 m-5">
                     <h2 class="text-center mb-5">You : <strong>5</strong></h2>
@@ -30,7 +36,7 @@
                     <h2 class="text-center mb-5">Computer : <strong>5</strong> </h2>
                     <center><img src="images/paper-icon.png" alt="" class="image-fluid" width="180"></center>
                 </div>
-            </div>
+                </div>
             <div class="play-btn">
                 <button class="btn btn-dark ms-5 col-2" style="width: 170px;"><strong>Rock</strong></button>
                 <button class="btn btn-dark col-2" style="width: 170px;"><strong>Paper</strong></button>
