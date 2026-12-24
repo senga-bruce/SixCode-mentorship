@@ -1,0 +1,19 @@
+.game-container{
+    margin: 20px auto;
+    min-height: 100%;
+    box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.5);
+}
+.character-container .player-1,.player-2{
+    width: 500px;
+    min-height: 300px;
+    box-shadow: 0 0 10px #00000080;
+    border-radius: 10px;
+}
+.character-container .vs{
+    width: 40px;
+    height: 45px;
+    box-shadow: 0 0 10px #00000080;
+    font-size: 20px;
+    font-weight: 600;
+    margin-top: 250px;
+}
