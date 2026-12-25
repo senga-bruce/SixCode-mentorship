@@ -12,11 +12,11 @@
     <div class="main-container">
         <div class="container game-container p-4">
             <div class="game-header d-flex">
-                <div class="header-image">
+                <div class="header-image" >
                     <img src="images/icon-2-copy.png" class="image-container ms-5">
                 </div>
                 <div class="sense-btn item-end mt-5">
-                    <button class="btn btn-danger ms-5 fs-6"><strong>Reset</strong></button>
+                    <button class="btn btn-danger ms-5 fs-6" onclick="resetScore()"><strong>Reset</strong></button>
                     <button class="btn btn-primary fs-6"><strong>Auto-play</strong></button>
                 </div>
             </div>
@@ -26,24 +26,30 @@
             </div> -->
             <div class="character-container d-flex">
                 <div class="player-1 p-5 m-5">
-                    <h2 class="text-center mb-5">You : <strong>5</strong></h2>
-                    <div class="icon">
-                        <center><img src="images/rock-icon.png" alt="" class="image-fluid" width="180"></center>
+                    <h2 class="text-center mb-5">You : <span id="player-1-score"><strong>0</strong></span></h2>
+                    <div class="icon" id="player-image">
+                        <center><img src="images/rock-icon.png" alt="" class="image-fluid" width="180" id="player-1"></center>
                     </div>
                 </div>
                 <div class="vs p-2">VS</div>
                 <div class="player-2 p-5 m-5">
-                    <h2 class="text-center mb-5">Computer : <strong>5</strong> </h2>
-                    <center><img src="images/paper-icon.png" alt="" class="image-fluid" width="180"></center>
+                    <h2 class="text-center mb-5">Computer : <span id="player-2-score"><strong>0</strong></span> </h2>
+                    <div class="icon" id="player2-image">
+                        <center><img src="images/rock-icon.png" alt="" class="image-fluid" width="180" id="player-2"></center>
+                    </div>
                 </div>
-                </div>
-            <div class="play-btn">
-                <button class="btn btn-dark ms-5 col-2" style="width: 170px;"><strong>Rock</strong></button>
-                <button class="btn btn-dark col-2" style="width: 170px;"><strong>Paper</strong></button>
-                <button class="btn btn-dark col-2" style="width: 170px;"><strong>Scissors</strong></button>
             </div>
+            <div class="score-announce">
+                <p class="text-center display-3 text-secondary fw-normal" id="msg"></p>
+            </div>
+            <div class="play-btn">
+                <center><button class="btn btn-dark ms-5 col-2" style="width: 170px;" onclick="gameOn('rock')"><strong>Rock</strong></button>
+                <button class="btn btn-dark col-2" style="width: 170px;" onclick="gameOn('paper')"><strong>Paper</strong></button>
+                <button class="btn btn-dark col-2" style="width: 170px;" onclick="gameOn('scissors')"><strong>Scissors</strong></button></center>
+            </div>
+            <br>
         </div>
     </div>
-    
+    <script src="js/index.js"></script>
 </body>
 </html>
